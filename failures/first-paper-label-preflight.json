@@ -1,0 +1,5 @@
+{
+  "failure": "Paper uses10shortened labels; exact source model set comparison failed before extension outcomes were computed or saved.",
+  "correction": "Explicit ten-label crosswalk verified against frozen metadata slugs and full paper scorecard. No model excluded, input/score/protocol population changed.",
+  "source_baseline": "Computed in memory but no result artifact persisted on this failed attempt."
+}

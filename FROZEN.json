@@ -1,0 +1,12 @@
+{
+  "PROTOCOL.md": "586a998d4f94387a8182fbe993a56aa8a836a961731c4a88ccef3719ab25eabe",
+  "run.py": "33d2ddd897882e9deb2d30b08f670d9c49880ab7a6e25921a9a3872456d9db08",
+  "check.py": "2165c64e48f9244a4baa603a746e61e0b53858fa5f1729ef8b7e8ae7bda03df5",
+  "paper-scorecard.json": "8525db5a6ea339893996d8d2c25fca082d2339964506c214e04381df3267da3b",
+  "paper-label-aliases.json": "8750ea5095bd7fd7a4f9dfa469aa69b52cd38fc53d957822ce4148e29d05714f",
+  "results/normalized.json": "078ba75c9176c817310f2c5a0dda64722294e411974cdf049af389754bf1469d",
+  "results/pairs.json": "eb637e83a2259ada7cc77be87ee20a2d7f46fcfc19c2cee77f6ac9fb5fd14843",
+  "results/scenarios.json": "75e9bb637748e0913bf1db22581b5eee0fc0ed8f671c9078bf1f7bcb6b595851",
+  "results/source-baseline.json": "2f2c3548376bcf85c7049e8ca3b28f2e079dcda6b381ef7680f1583071fae133",
+  "results/summary.json": "d5bd79f07d538b7b1e85a33589676cd65561d3ae390d840431defd5489ec4f5d"
+}

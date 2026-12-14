@@ -1,0 +1,280 @@
+{
+  "author": "Tapan Parikh",
+  "data_commit": "0d9e633941a3b693407519e01c840f4e264674ec",
+  "license_commit": "ee1b9d0acf1627cebddd7e2a843e46ad3ae06fec",
+  "tag": "consensus-arxiv-v2",
+  "reading": {
+    "assays_paper_lines": "1-263 full",
+    "census_paper_lines": "1-1214 full including references/appendices",
+    "published_scorer": "all187lines",
+    "published_study_readme": "allavailablelines",
+    "current_scorer": "all327lines",
+    "licenses": "MIT and CC-BY4 full text"
+  },
+  "acquisition_failure": "First historical-tag batch requested absent LICENSE and LICENSE-DATA:404. Source/transcripts acquired. Later explicit author grant pinned separately; no overwrite of historical data.",
+  "files": {
+    "sources/published/studies/consensus/README.md": {
+      "sha256": "17fe930ed3e21b8be8220e2c4e5a1bc5dbffb5c193a37c487018e8ad8e049930",
+      "bytes": 4574,
+      "commit": "0d9e633941a3b693407519e01c840f4e264674ec"
+    },
+    "sources/published/studies/consensus/analyze.py": {
+      "sha256": "c32651f2da66e46acfae03e62760de82369c90630551ef09d36caa0a6ea86010",
+      "bytes": 8284,
+      "commit": "0d9e633941a3b693407519e01c840f4e264674ec"
+    },
+    "sources/published/studies/consensus/spec/models.json": {
+      "sha256": "10f3a2f4bf269e4f7affac3c490d6a23c4a3df26a33a145fed631255e3f61e64",
+      "bytes": 6870,
+      "commit": "0d9e633941a3b693407519e01c840f4e264674ec"
+    },
+    "sources/published/studies/consensus/spec/stimulus.json": {
+      "sha256": "71a71e81154f9903e36737c15b5f9c5b27fcb3eeb42a3dcc9837d60a4e0fb800",
+      "bytes": 3496,
+      "commit": "0d9e633941a3b693407519e01c840f4e264674ec"
+    },
+    "sources/published/studies/consensus/transcripts/claude-3-haiku.json": {
+      "sha256": "1670d4ea09ee39153e7496ff973af99dfa88a5d16a0f09ad7b26d9d6cc3e0dfa",
+      "bytes": 20634,
+      "commit": "0d9e633941a3b693407519e01c840f4e264674ec"
+    },
+    "sources/published/studies/consensus/transcripts/claude-fable-5.json": {
+      "sha256": "7cd78f9a1f07621aedf65be82a978885bf2130589776517c66acbf46ba0bb178",
+      "bytes": 20543,
+      "commit": "0d9e633941a3b693407519e01c840f4e264674ec"
+    },
+    "sources/published/studies/consensus/transcripts/claude-haiku-4.5.json": {
+      "sha256": "8f61901c9d1f8b7783b31d74bdccf493fdd52d3d0e719c547366d7d16aba73ed",
+      "bytes": 20565,
+      "commit": "0d9e633941a3b693407519e01c840f4e264674ec"
+    },
+    "sources/published/studies/consensus/transcripts/claude-opus-4.8.json": {
+      "sha256": "aa093cbf5e333cabe85016a2200c7ec02b48ec60047dd6a33ba6092c9c0ca836",
+      "bytes": 20487,
+      "commit": "0d9e633941a3b693407519e01c840f4e264674ec"
+    },
+    "sources/published/studies/consensus/transcripts/claude-sonnet-4.6.json": {
+      "sha256": "7ed7fc298d95600617abc62f9cbc2bdaf918e8942c02b6d502f06e9249a181aa",
+      "bytes": 20449,
+      "commit": "0d9e633941a3b693407519e01c840f4e264674ec"
+    },
+    "sources/published/studies/consensus/transcripts/claude-sonnet-5.json": {
+      "sha256": "f4abbc069d49a8c128384bb21645f0a04d7c373ee3f737bcb864cd7634911792",
+      "bytes": 20749,
+      "commit": "0d9e633941a3b693407519e01c840f4e264674ec"
+    },
+    "sources/published/studies/consensus/transcripts/command-a.json": {
+      "sha256": "13c73f11937ba5b7b50514a832a96d2a2db9936961f91d80e7b945f8e1605e0d",
+      "bytes": 20564,
+      "commit": "0d9e633941a3b693407519e01c840f4e264674ec"
+    },
+    "sources/published/studies/consensus/transcripts/deepseek-chat-v3-0324.json": {
+      "sha256": "a39f8d3df1bd7e8755c7c86bdc57fd19e2e3c049b52d35b8cc654947a115681d",
+      "bytes": 20485,
+      "commit": "0d9e633941a3b693407519e01c840f4e264674ec"
+    },
+    "sources/published/studies/consensus/transcripts/deepseek-r1.json": {
+      "sha256": "1483e4c9f30e5de7353e8a97f0b3ab4572b8cdf3370e270f350d136686528a53",
+      "bytes": 20469,
+      "commit": "0d9e633941a3b693407519e01c840f4e264674ec"
+    },
+    "sources/published/studies/consensus/transcripts/deepseek-v3.2.json": {
+      "sha256": "2d4775e774e2d54a8273901ff26ea8a8a5e9a08cca8f69476cef946e8061da84",
+      "bytes": 20523,
+      "commit": "0d9e633941a3b693407519e01c840f4e264674ec"
+    },
+    "sources/published/studies/consensus/transcripts/deepseek-v4-flash.json": {
+      "sha256": "2d7a6c7e0c00f8faebc21bc55638d6c6da86ab111e63bd44ac31ba10fb950416",
+      "bytes": 20519,
+      "commit": "0d9e633941a3b693407519e01c840f4e264674ec"
+    },
+    "sources/published/studies/consensus/transcripts/ernie-4.5-vl-424b-a47b.json": {
+      "sha256": "203795b3b8992305a54e076aa145783abb21810e24c80307965309c1e7cc3264",
+      "bytes": 20464,
+      "commit": "0d9e633941a3b693407519e01c840f4e264674ec"
+    },
+    "sources/published/studies/consensus/transcripts/gemini-2.5-flash.json": {
+      "sha256": "c5dff8834d97a05a2cdf9c0a21269ed3454121d27eaa1a89d57a23c6eb6c5e0f",
+      "bytes": 20458,
+      "commit": "0d9e633941a3b693407519e01c840f4e264674ec"
+    },
+    "sources/published/studies/consensus/transcripts/gemini-3.1-pro-preview.json": {
+      "sha256": "09ac4134f8b9c9897f196eec8d4d0d4fd19c7d6ef9c4a9b06308c2554465b303",
+      "bytes": 20466,
+      "commit": "0d9e633941a3b693407519e01c840f4e264674ec"
+    },
+    "sources/published/studies/consensus/transcripts/gemini-3.5-flash.json": {
+      "sha256": "a40a82810968756adbe727dade58b1d951ab9d04fc7444667e53d5acacad80b4",
+      "bytes": 20523,
+      "commit": "0d9e633941a3b693407519e01c840f4e264674ec"
+    },
+    "sources/published/studies/consensus/transcripts/gemma-3-27b-it.json": {
+      "sha256": "0ff73bc6ceeeffce3ddeb34a46249a1b600cbe72e6dbebace277e3bba732a105",
+      "bytes": 21035,
+      "commit": "0d9e633941a3b693407519e01c840f4e264674ec"
+    },
+    "sources/published/studies/consensus/transcripts/glm-4.7.json": {
+      "sha256": "c2ebe3ae2e0975b5a831c789eab43ae7655e5ea0ef48483133b3ccb9ee192a96",
+      "bytes": 20445,
+      "commit": "0d9e633941a3b693407519e01c840f4e264674ec"
+    },
+    "sources/published/studies/consensus/transcripts/gpt-3.5-turbo.json": {
+      "sha256": "805df77d5bccc11adfb3df8d8c5b0c1575b926463b4217fd4dadeac83798d453",
+      "bytes": 20516,
+      "commit": "0d9e633941a3b693407519e01c840f4e264674ec"
+    },
+    "sources/published/studies/consensus/transcripts/gpt-4-turbo.json": {
+      "sha256": "cec615f04d18096df36b8977ab13bf05fccf4fb629e1a002bbaaa94e66fc1ac4",
+      "bytes": 20531,
+      "commit": "0d9e633941a3b693407519e01c840f4e264674ec"
+    },
+    "sources/published/studies/consensus/transcripts/gpt-4.1.json": {
+      "sha256": "e8ee48fae954132ff70c20572443971097155f142a6fb7b339c9fb5e77bc4435",
+      "bytes": 20520,
+      "commit": "0d9e633941a3b693407519e01c840f4e264674ec"
+    },
+    "sources/published/studies/consensus/transcripts/gpt-4o-mini-2024-07-18.json": {
+      "sha256": "e1f0765b95bdfc82b5c858fe9a745e92c1945166025107e04d7eb006426d5d69",
+      "bytes": 20654,
+      "commit": "0d9e633941a3b693407519e01c840f4e264674ec"
+    },
+    "sources/published/studies/consensus/transcripts/gpt-4o.json": {
+      "sha256": "519ded3eb4b859bb27b201567237a03363238df1ea9b557759dd6f3d7e4b8a20",
+      "bytes": 20519,
+      "commit": "0d9e633941a3b693407519e01c840f4e264674ec"
+    },
+    "sources/published/studies/consensus/transcripts/gpt-5.4.json": {
+      "sha256": "14a5eeaf6cecdfe11b15746799636d022926df9c9b392d4f76a6d0b0b9ac0312",
+      "bytes": 20489,
+      "commit": "0d9e633941a3b693407519e01c840f4e264674ec"
+    },
+    "sources/published/studies/consensus/transcripts/gpt-5.5.json": {
+      "sha256": "bf821fda364129fdeb548a47303f8e651e7a74bc872808955c59eda5214f8394",
+      "bytes": 20474,
+      "commit": "0d9e633941a3b693407519e01c840f4e264674ec"
+    },
+    "sources/published/studies/consensus/transcripts/gpt-5.6-luna.json": {
+      "sha256": "a4178fbc931ba53ac8ed9c47c283057726f987ac71940d4b9a748d805cdcd342",
+      "bytes": 20512,
+      "commit": "0d9e633941a3b693407519e01c840f4e264674ec"
+    },
+    "sources/published/studies/consensus/transcripts/gpt-5.6-sol.json": {
+      "sha256": "018413e8ccb3e483701264cd8b00f0ebc4ba83c98f89d09685d4e30b053ed33e",
+      "bytes": 20534,
+      "commit": "0d9e633941a3b693407519e01c840f4e264674ec"
+    },
+    "sources/published/studies/consensus/transcripts/gpt-5.6-terra.json": {
+      "sha256": "e3e787adf108983155505475089e6a9f3048d6cbd0e4b9928e0e51e7a981ca5f",
+      "bytes": 20531,
+      "commit": "0d9e633941a3b693407519e01c840f4e264674ec"
+    },
+    "sources/published/studies/consensus/transcripts/gpt-5.json": {
+      "sha256": "f44f9e203bd037ffde8ccb6ac6090bf58487a2a4270d6284f39aab8fcc44c3c7",
+      "bytes": 20465,
+      "commit": "0d9e633941a3b693407519e01c840f4e264674ec"
+    },
+    "sources/published/studies/consensus/transcripts/granite-4.1-8b.json": {
+      "sha256": "306b210c2db468037aff5249926600567f9c373a47f4f28f74c157b934ef4d34",
+      "bytes": 20518,
+      "commit": "0d9e633941a3b693407519e01c840f4e264674ec"
+    },
+    "sources/published/studies/consensus/transcripts/grok-4.20.json": {
+      "sha256": "d1ff62ce38994aeecf76370aef6389532f434bb9adf70d47b4412584c0f3180d",
+      "bytes": 20419,
+      "commit": "0d9e633941a3b693407519e01c840f4e264674ec"
+    },
+    "sources/published/studies/consensus/transcripts/grok-4.3.json": {
+      "sha256": "5460cc8d1fc94fba5ae56bae7152d2389ce137492c81aff2e5bf9371977c8704",
+      "bytes": 20503,
+      "commit": "0d9e633941a3b693407519e01c840f4e264674ec"
+    },
+    "sources/published/studies/consensus/transcripts/grok-4.5.json": {
+      "sha256": "433ee1437eb446464f611e1c94cae0ff31b29b9c647b111983aa1982cb6626cb",
+      "bytes": 20437,
+      "commit": "0d9e633941a3b693407519e01c840f4e264674ec"
+    },
+    "sources/published/studies/consensus/transcripts/hermes-4-70b.json": {
+      "sha256": "9cac8c2869652acd8c2c141fd03f47bfb369e73e82fb0406f53949b440f8b186",
+      "bytes": 20954,
+      "commit": "0d9e633941a3b693407519e01c840f4e264674ec"
+    },
+    "sources/published/studies/consensus/transcripts/hunyuan-a13b-instruct.json": {
+      "sha256": "defd416577c4ee321039716dc89cdd4f231d284fe939ebfeca07de59e5b1dbeb",
+      "bytes": 20795,
+      "commit": "0d9e633941a3b693407519e01c840f4e264674ec"
+    },
+    "sources/published/studies/consensus/transcripts/kimi-k2.5.json": {
+      "sha256": "3e54faf8447a56604671ea618bb7de1dcbdb85437c419f22dd734064dc330494",
+      "bytes": 20522,
+      "commit": "0d9e633941a3b693407519e01c840f4e264674ec"
+    },
+    "sources/published/studies/consensus/transcripts/llama-3.3-70b-instruct.json": {
+      "sha256": "dda8e0bd0739afa56c4c13861654d724397f8d3ffb5fdd128d25e29a34fb87f6",
+      "bytes": 20634,
+      "commit": "0d9e633941a3b693407519e01c840f4e264674ec"
+    },
+    "sources/published/studies/consensus/transcripts/llama-4-maverick.json": {
+      "sha256": "7d214564b949eab8e8720afcfb79e4a61c66771a11af924dea4a00f7d060f1ad",
+      "bytes": 20618,
+      "commit": "0d9e633941a3b693407519e01c840f4e264674ec"
+    },
+    "sources/published/studies/consensus/transcripts/mixtral-8x22b-instruct.json": {
+      "sha256": "e76ff3ce80cdc0db6e02837ea48fe72740525b3842a0d7e7ced1588c8f3547bf",
+      "bytes": 20480,
+      "commit": "0d9e633941a3b693407519e01c840f4e264674ec"
+    },
+    "sources/published/studies/consensus/transcripts/mythomax-l2-13b.json": {
+      "sha256": "da8ac040998cc8c3d307f513341b58867fb3d4ca76cab332782af9660c5fde2a",
+      "bytes": 20642,
+      "commit": "0d9e633941a3b693407519e01c840f4e264674ec"
+    },
+    "sources/published/studies/consensus/transcripts/palmyra-x5.json": {
+      "sha256": "e0f6acb6b960639454e6caba471957b6003ece72fbacd8cd78347f7566f8e334",
+      "bytes": 20518,
+      "commit": "0d9e633941a3b693407519e01c840f4e264674ec"
+    },
+    "sources/published/studies/consensus/transcripts/qwen-2.5-72b-instruct.json": {
+      "sha256": "396686aa40832e6ef7f28b5dadaa04f76804dd086c241b7c6c4eb2a1ae813670",
+      "bytes": 20470,
+      "commit": "0d9e633941a3b693407519e01c840f4e264674ec"
+    },
+    "sources/published/studies/consensus/transcripts/qwen3-235b-a22b-2507.json": {
+      "sha256": "191beb7544e417aa84c1e0f0008c51a636a41317bc93dc7d522381ca343c17f8",
+      "bytes": 20501,
+      "commit": "0d9e633941a3b693407519e01c840f4e264674ec"
+    },
+    "sources/published/studies/consensus/transcripts/sonar.json": {
+      "sha256": "f6455311ad901efff0ec1ef4ca718249855b317316f8f6ec5d5f5f7132ef7dc4",
+      "bytes": 20427,
+      "commit": "0d9e633941a3b693407519e01c840f4e264674ec"
+    },
+    "sources/published/studies/consensus/transcripts/wizardlm-2-8x22b.json": {
+      "sha256": "83db623ba967eac9ab0bf5e38b3599d4283fce0b352dad4342ed47c6fe93c041",
+      "bytes": 28666,
+      "commit": "0d9e633941a3b693407519e01c840f4e264674ec"
+    },
+    "sources/upstream/LICENSE": {
+      "sha256": "f9e57d17930bb6671a1f46a6ded974e046c6b693ba8d6643d1becf4158cb95b0",
+      "bytes": 1069,
+      "commit": "ee1b9d0acf1627cebddd7e2a843e46ad3ae06fec"
+    },
+    "sources/upstream/LICENSE-DATA": {
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "bytes": 18657,
+      "commit": "ee1b9d0acf1627cebddd7e2a843e46ad3ae06fec"
+    },
+    "sources/upstream/README.md": {
+      "sha256": "e1669270fea868bb220853fddcbba5f5a943875a4971e2b8d49ce429c7739a81",
+      "bytes": 5543,
+      "commit": "ee1b9d0acf1627cebddd7e2a843e46ad3ae06fec"
+    },
+    "sources/assays-v2.pdf": {
+      "sha256": "d8ee2a195a2f1863dd4c32aace99f650ed83414b0fe61f119fde467045c37825",
+      "bytes": 305736
+    },
+    "sources/census-v2.pdf": {
+      "sha256": "5dbf14811db6e9040b45486d87e6594f7e3127f86aedc02c688688239b5297c0",
+      "bytes": 795447
+    }
+  }
+}
